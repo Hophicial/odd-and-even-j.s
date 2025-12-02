@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Odd or Even Checker</title>
+  </head>
+  <body>
+
+    <h2>Enter a Number</h2>
+
+    <input type="number" id="numInput" placeholder="Type your number here">
+    <button onclick="checkNumber()">Check</button>
+
+    <p id="result"></p>
+
+    <script>
+      function checkNumber() {
+        let num = document.getElementById("numInput").value;
+        let message = "";
+
+        if (num % 2 == 0) {
+          message = "The number is Even";
+        }
+
+        if (num % 2 == 1) {
+          message = "The number is Odd";
+        }
+
+        document.getElementById("result").innerHTML = message;
+      }
+    </script>
+
+  </body>
+</html>
